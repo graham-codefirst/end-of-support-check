@@ -17,7 +17,7 @@
   Run:   powershell -ExecutionPolicy Bypass -File .\end-of-support-check.ps1
   Save:  powershell -ExecutionPolicy Bypass -File .\end-of-support-check.ps1 -CsvPath .\support-status.csv
 
-  Support dates generated on 2026-11-11 from https://www.codefirst.co.uk/end-of-life/
+  Support dates generated on 2026-12-16 from https://www.codefirst.co.uk/end-of-life/
   Check the vendor's own page before relying on a date for a decision.
 #>
 param([string]$CsvPath)
@@ -52,7 +52,7 @@ $dates = @{
   'ws-2003' = @{ Name = 'Windows Server 2003'; End = '2015-07-14'; PaidEnd = $null }
   'ws-2008' = @{ Name = 'Windows Server 2008 and 2008 R2'; End = '2020-01-14'; PaidEnd = '2023-01-10' }
   'ws-2012' = @{ Name = 'Windows Server 2012 and 2012 R2'; End = '2023-10-10'; PaidEnd = '2026-10-13' }
-  'ws-2016' = @{ Name = 'Windows Server 2016'; End = '2027-01-12'; PaidEnd = '2030-01-12' }
+  'ws-2016' = @{ Name = 'Windows Server 2016'; End = '2027-01-12'; PaidEnd = '2030-01-08' }
   'ws-2019' = @{ Name = 'Windows Server 2019'; End = '2029-01-09'; PaidEnd = $null }
   'ws-2022' = @{ Name = 'Windows Server 2022'; End = '2031-10-14'; PaidEnd = $null }
   'ws-2025' = @{ Name = 'Windows Server 2025'; End = '2034-11-14'; PaidEnd = $null }
